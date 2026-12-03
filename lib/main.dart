@@ -12,11 +12,11 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Story Magic',
+      title: 'my Story book',
       home: Scaffold(
         appBar: AppBar(
           title: const Text(
-            "My Story Book",
+            "Story Magic",
             style: TextStyle(
               color: Colors.white,
               fontSize: 25,
