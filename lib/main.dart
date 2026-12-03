@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
           title: const Text(
             "Story Magic",
             style: TextStyle(
-              color: Colors.black,
+              color: Colors.white,
               fontSize: 25,
             ),
           ),
